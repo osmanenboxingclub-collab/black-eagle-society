@@ -1,0 +1,279 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #111;
+    color: white;
+}
+
+header {
+    background: #000;
+    padding: 15px 40px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: gold;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: gold;
+}
+
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h1 {
+    font-size: 4rem;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    max-width: 700px;
+    margin: auto;
+    line-height: 1.7;
+}
+
+.btn {
+    display: inline-block;
+    background: gold;
+    color: black;
+    padding: 12px 25px;
+    margin-top: 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.section {
+    padding: 60px 10%;
+}
+
+.card {
+    background: #1d1d1d;
+    padding: 25px;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+form {
+    max-width: 400px;
+    margin: auto;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 5px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+    background: gold;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.post {
+    background: #222;
+    padding: 20px;
+    margin-top: 15px;
+    border-radius: 8px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #000;
+    margin-top: 40px;
+}<!DOCTYPE html>
+<html>
+<head>
+    <title>Black Eagle Society</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<nav>
+<div class="logo">Black Eagle Society</div>
+
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="info.html">Information</a></li>
+<li><a href="social.html">Community</a></li>
+<li><a href="login.html">Member Login</a></li>
+</ul>
+</nav>
+</header>
+
+<section class="hero">
+<h1>Welcome to the Black Eagle Society</h1>
+
+<p>
+A community dedicated to knowledge, leadership,
+innovation, collaboration, and meaningful discussion.
+Visitors are welcome to explore our public resources,
+while members enjoy exclusive collaboration areas.
+</p>
+
+<a href="info.html" class="btn">Learn More</a>
+
+</section>
+
+<footer>
+© 2026 Black Eagle Society
+</footer>
+
+</body>
+</html><!DOCTYPE html>
+<html>
+<head>
+<title>Community - Black Eagle Society</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<nav>
+<div class="logo">Black Eagle Society</div>
+
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="info.html">Information</a></li>
+<li><a href="social.html">Community</a></li>
+<li><a href="login.html">Member Login</a></li>
+</ul>
+</nav>
+</header>
+
+<section class="section">
+
+<h1>Community Discussion</h1>
+
+<p>
+Visitors may read public discussions.
+Members can log in to create posts and participate.
+</p>
+
+<div class="post">
+<h3>Leadership Discussion</h3>
+<p>
+How can communities better support future leaders?
+</p>
+</div>
+
+<div class="post">
+<h3>Innovation Ideas</h3>
+<p>
+Share thoughts about technology, education, and collaboration.
+</p>
+</div>
+
+</section>
+
+<footer>
+© 2026 Black Eagle Society
+</footer>
+
+</body>
+</html><!DOCTYPE html>
+<html>
+<head>
+<title>Member Login</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<nav>
+<div class="logo">Black Eagle Society</div>
+
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="info.html">Information</a></li>
+<li><a href="social.html">Community</a></li>
+<li><a href="login.html">Member Login</a></li>
+</ul>
+</nav>
+</header>
+
+<section class="section">
+
+<h1>Member Login</h1>
+
+<form id="loginForm">
+
+<input
+type="email"
+placeholder="Email Address"
+required>
+
+<input
+type="password"
+placeholder="Password"
+required>
+
+<button type="submit">
+Login
+</button>
+
+</form>
+
+</section>
+
+<script src="script.js"></script>
+
+<footer>
+© 2026 Black Eagle Society
+</footer>
+
+</body>
+</html>document.addEventListener("DOMContentLoaded", () => {
+
+const loginForm = document.getElementById("loginForm");
+
+if(loginForm){
+
+loginForm.addEventListener("submit", function(e){
+
+e.preventDefault();
+
+alert(
+"Login system placeholder. Connect to a database or authentication service."
+);
+
+});
+
+}
+
+});
